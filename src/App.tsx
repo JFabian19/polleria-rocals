@@ -122,13 +122,25 @@ export default function App() {
       </header>
 
       {/* Infinity Marquee */}
-      <div className="w-full bg-[#FF5E00] py-6 transform -rotate-2 shadow-[0_10px_30px_rgba(0,0,0,0.5)] relative z-10 my-16 overflow-hidden border-y-2 border-white/10">
-        <div className="flex animate-marquee gap-12 items-center">
-          {[...Array(12)].map((_, i) => (
-            <React.Fragment key={i}>
-              <span className="text-white text-4xl md:text-6xl font-black uppercase italic tracking-tighter">EL MEJOR SABOR</span>
-              <span className="text-white/40 text-3xl md:text-4xl">★</span>
-            </React.Fragment>
+      <div className="w-full bg-[#FF5E00] py-4 transform -rotate-2 shadow-[0_10px_30px_rgba(0,0,0,0.5)] relative z-10 my-12 overflow-hidden border-y-2 border-white/10 flex">
+        <div className="flex whitespace-nowrap animate-marquee">
+          {[...Array(10)].map((_, i) => (
+            <div key={i} className="flex items-center gap-8 px-8">
+              <span className="text-white text-3xl md:text-5xl font-black uppercase italic tracking-tighter">
+                EL MEJOR SABOR
+              </span>
+              <span className="text-white/40 text-2xl md:text-3xl">★</span>
+            </div>
+          ))}
+        </div>
+        <div className="flex whitespace-nowrap animate-marquee" aria-hidden="true">
+          {[...Array(10)].map((_, i) => (
+            <div key={i} className="flex items-center gap-8 px-8">
+              <span className="text-white text-3xl md:text-5xl font-black uppercase italic tracking-tighter">
+                EL MEJOR SABOR
+              </span>
+              <span className="text-white/40 text-2xl md:text-3xl">★</span>
+            </div>
           ))}
         </div>
       </div>
