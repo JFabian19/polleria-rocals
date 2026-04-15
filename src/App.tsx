@@ -122,24 +122,14 @@ export default function App() {
       </header>
 
       {/* Infinity Marquee */}
-      <div className="w-full bg-[#FF5E00] py-4 transform -rotate-1 shadow-2xl relative z-10 my-12 overflow-hidden">
-        <div className="flex w-max">
-          <div className="flex animate-marquee gap-12 pr-12 items-center">
-            {[...Array(6)].map((_, i) => (
-              <React.Fragment key={i}>
-                <span className="text-white text-3xl md:text-5xl font-black uppercase italic tracking-tighter">EL MEJOR SABOR</span>
-                <span className="text-white/40 text-2xl md:text-3xl">★</span>
-              </React.Fragment>
-            ))}
-          </div>
-          <div className="flex animate-marquee gap-12 pr-12 items-center" aria-hidden="true">
-            {[...Array(6)].map((_, i) => (
-              <React.Fragment key={i}>
-                <span className="text-white text-3xl md:text-5xl font-black uppercase italic tracking-tighter">EL MEJOR SABOR</span>
-                <span className="text-white/40 text-2xl md:text-3xl">★</span>
-              </React.Fragment>
-            ))}
-          </div>
+      <div className="w-full bg-[#FF5E00] py-6 transform -rotate-2 shadow-[0_10px_30px_rgba(0,0,0,0.5)] relative z-10 my-16 overflow-hidden border-y-2 border-white/10">
+        <div className="flex animate-marquee gap-12 items-center">
+          {[...Array(12)].map((_, i) => (
+            <React.Fragment key={i}>
+              <span className="text-white text-4xl md:text-6xl font-black uppercase italic tracking-tighter">EL MEJOR SABOR</span>
+              <span className="text-white/40 text-3xl md:text-4xl">★</span>
+            </React.Fragment>
+          ))}
         </div>
       </div>
 
