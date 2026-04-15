@@ -98,7 +98,7 @@ export default function App() {
       {/* Hero / Branding Section */}
       <header className="w-full max-w-4xl pt-10 px-6 mb-10 flex flex-col items-center text-center">
         <div className="flex flex-col items-center gap-6">
-          <div className="flex items-center justify-center bg-white rounded-3xl p-4 shadow-[0_20px_50px_rgba(255,255,255,0.1)] w-fit hover:scale-105 transition-transform duration-500">
+          <div className="flex items-center justify-center bg-white rounded-3xl p-4 shadow-[0_20px_50px_rgba(255,255,255,0.1)] w-fit hover:scale-105 transition-all duration-500 animate-float">
             <img 
               src="/polleria rocals.webp" 
               alt="Pollería Rocal's Logo" 
@@ -129,7 +129,7 @@ export default function App() {
               <span className="text-white text-3xl md:text-5xl font-black uppercase italic tracking-tighter">
                 EL MEJOR SABOR
               </span>
-              <span className="text-white/40 text-2xl md:text-3xl">★</span>
+              <span className="text-white/40 text-2xl md:text-3xl animate-spin-slow">★</span>
             </div>
           ))}
         </div>
@@ -139,7 +139,7 @@ export default function App() {
               <span className="text-white text-3xl md:text-5xl font-black uppercase italic tracking-tighter">
                 EL MEJOR SABOR
               </span>
-              <span className="text-white/40 text-2xl md:text-3xl">★</span>
+              <span className="text-white/40 text-2xl md:text-3xl animate-spin-slow">★</span>
             </div>
           ))}
         </div>
